@@ -1,0 +1,24 @@
+
+.list li a:hover{
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.side li a:hover{
+  /* background-color: #007bff; */
+  color: white;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.side li a{
+  /* background-color: #007bff; */
+  opacity: 0.5;
+  color: white;
+  cursor: pointer;
+}
+
+.sideHead{
+  font-size: 0.8rem;
+}
