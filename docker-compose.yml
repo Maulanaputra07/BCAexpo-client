@@ -1,0 +1,12 @@
+services:
+  bcaexpo-frontend:
+    container_name: bcaexpo-frontend
+    build: .
+    ports:
+      - "8005:80"
+    networks:
+      - bcaexpo-networks
+
+networks:
+  bcaexpo-networks:
+    driver: bridge
