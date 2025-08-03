@@ -3,7 +3,7 @@ import cars from '../assets/cars.png';
 import "../custom_css/login.css";
 import { useAxios } from "../config/hooks";
 import { useNavigate } from "react-router-dom";
-import { useAuth } from "../config/Provider";
+import { useAuth } from "../config/provider";
 
 function Login() {
     const beaxios = useAxios();

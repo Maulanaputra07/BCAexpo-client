@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { AuthGuard } from "../../config/guard";
 import { useAxios } from "../../config/hooks";
-import { formatDate } from "../../config/Provider";
+import { formatDate } from "../../config/provider";
 import Swal from "sweetalert2";
 import { Pencil, TrashSimple } from "@phosphor-icons/react";
 

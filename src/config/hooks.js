@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useContext } from "react";
-import { AuthContext } from "./Provider";
+import { AuthContext } from "./provider";
 
 export const useAxios = () => {
     const token = localStorage?.getItem("token");

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import profile from "../assets/admin-user.png"
 import { User } from "@phosphor-icons/react";
-import { useAuth } from "../config/Provider";
+import { useAuth } from "../config/provider";
 import { GiHamburgerMenu } from "react-icons/gi";
 
 export default function Navbar({toggleSidebar}) {
