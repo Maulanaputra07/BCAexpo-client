@@ -10,7 +10,7 @@ import Dashboard from './pages/admin/dashboard';
 import Home from './pages/admin/home';
 import Registration from './pages/admin/registration';
 import ListCar from './pages/admin/listcar';
-import { AuthProvider } from './config/Provider';
+import { AuthProvider } from './config/provider';
 import { CheckIn } from './pages/display/checkin';
 import TestDrive from './pages/admin/testdrive';
 import RegisterTestDrive from './pages/admin/registerdrive';

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { AuthGuard } from "../../config/guard";
 import { useAxios } from "../../config/hooks";
-import { formatDate } from "../../config/Provider";
+import { formatDate } from "../../config/provider";
 
 export default function Home() {
     const beaxios = useAxios();
